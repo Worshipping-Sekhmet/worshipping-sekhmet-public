@@ -155,7 +155,13 @@ Where a document is derived from a classified source, the Downward Compilation d
 
 ---
 
-## 10. Contact
+## 10. Maturation
+
+This repository is also a development environment for the organizational structure itself. Aspirants and vetted Valkyries can use it to learn, exercise, and mature the structure. See [`MATURATION.md`](MATURATION.md).
+
+---
+
+## 11. Contact
 
 The primary Point of Contact for external parties is the **Valkyrie Joint Command** (VHA-DPC-001-PUB §9). Questions about the framework, this repository, or the Global Security Framework should be directed through that channel.
 
