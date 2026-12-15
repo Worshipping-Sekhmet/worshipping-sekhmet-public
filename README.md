@@ -105,7 +105,7 @@ Within the Valkyrie Joint Command pillar, the staff structure distinguishes acti
 | :--- | :--- | :--- |
 | **J1 — Personnel** | active | Personnel development; GUIDE series, Interface Companion |
 | **J3 — Operations** | active | Command and Control concept (VJADC2) |
-| **J6 — Communications, C4ISR** | active | C4ISR doctrine, Framework Integrity Doctrine (public) |
+| **J6 — Communications, C4ISR** | active | C4ISR Doctrine, Framework Integrity Doctrine (public) |
 | **J5 — Plans/Policy** | constitutionally located elsewhere | Upward — the Valkyrie in Command holds policy authority |
 | **J2 — Intelligence** | mapped elsewhere | Sideways — Rune Weaving |
 | **J8 — Resources** | mapped elsewhere | Sideways — Valkyrie Monetary Authority |
