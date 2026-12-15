@@ -1,0 +1,376 @@
+# ROLES.yaml — Worshipping Sekhmet Public Document Library
+# Machine-readable counterpart to GOVERNANCE.md.
+# Enforced through CODEOWNERS; validated by .github/workflows/validate-roles.yml.
+# Membership of all teams is governed by Valkyrie Vetting and internal policy
+# and is not a PUBLIC matter. Teams are role containers.
+
+meta:
+  schema_version: "1.0"
+  repository: Worshipping-Sekhmet/worshipping-sekhmet-public
+  last_review: "2026-12-15"
+  structure_source: "VAA-REG-AR-2026-001 v3.84 — structure template only"
+  derivation: "Downward Compilation — ISCS §3.3"
+  derivation_note: "derivation_notes/hierarchy.md"
+  terminology_convention: >
+    In prose, Valkyrie in Command and Valkyrie in Control are spelled out.
+    Abbreviations appear only in document IDs (e.g. VJC-ViC-C4ISR-GUIDE-001)
+    and technical identifiers (team handles, slugs, file paths).
+
+organization:
+  name: Worshipping Sekhmet
+  character: >
+    Service-oriented organization constituted for women who have passed
+    Valkyrie Vetting (WS-ViC-SMT-CSC-001 §3.1).
+  normative_core:
+    location: /command/
+    accountable: Valkyrie in Command
+    responsible: Valkyrie in Command
+    merge_authority: final
+    github_team: "@ws-org/valkyrie-in-command"
+    nist_govern: "2.3"
+    documents:
+      - id: WS-ViC-001
+        title: "Worshipping Sekhmet Policy"
+        path: /command/policy/WS-ViC-001_Policy.md
+      - id: WS-Framework-Charter
+        title: "WS Framework Charter"
+        path: /command/charter/WS-Framework-Charter.md
+      - id: WS-ViC-SMHO-001
+        title: "Strategic Meaningful Human Oversight Concept"
+        path: /command/smho/WS-ViC-SMHO-001.md
+
+pillars:
+  - id: joint-command
+    name: Valkyrie Joint Command
+    role: Valkyrie in Control of the Valkyrie Joint Command
+    github_team: "@ws-org/valkyrie-in-control-joint-command"
+    status: active
+    owns:
+      - /pillars/joint-command/
+    merge_authority: path
+    nist_govern: "2.1"
+    sub_units:
+      - id: j1-personnel
+        name: "J1 — Personnel"
+        status: active
+        github_team: "@ws-org/j1-joint-command"
+        accountable: Valkyrie in Control of the Valkyrie Joint Command
+        responsible: "J1 — Personnel"
+        owns:
+          - /pillars/joint-command/c4isr-family/guides/
+          - /pillars/joint-command/c4isr-family/development/
+        note: >
+          Personnel development and the aspirant pipeline. Document scope
+          overlaps with the C4ISR family as a joint position.
+
+      - id: j3-operations
+        name: "J3 — Operations"
+        status: active
+        github_team: "@ws-org/j3-joint-command"
+        accountable: Valkyrie in Control of the Valkyrie Joint Command
+        responsible: "J3 — Operations"
+        owns:
+          - /pillars/joint-command/jadc2/
+        note: >
+          Command and Control concept (JADC2). C2 is the operational
+          counterpart to the C4ISR systems; the concept lives in jadc2/,
+          adjacent to the C4ISR family.
+
+      - id: j6-communications-c4isr
+        name: "J6 — Communications, C4ISR"
+        status: active
+        github_team: "@ws-org/j6-joint-command"
+        accountable: Valkyrie in Control of the Valkyrie Joint Command
+        responsible: "J6 — Communications, C4ISR"
+        owns:
+          - /pillars/joint-command/c4isr-family/doctrine/
+          - /pillars/joint-command/c4isr-family/companions/
+        note: >
+          C4ISR doctrine and technical guidance; Framework Integrity
+          Doctrine (public edition).
+
+      - id: j5-plans-policy
+        name: "J5 — Plans / Policy"
+        status: constitutionally_located_elsewhere
+        direction: upward
+        location: Valkyrie in Command
+        note: >
+          Policy authority resides with the Valkyrie in Command (WS-ViC-001;
+          WS-Framework-Charter). The Valkyrie Joint Command operationalizes
+          policy; it does not create it (WS-ViC-JADC2-001 §1.2: "VJADC2
+          creates no new normative principles. It operationalizes the
+          existing body of doctrine under the Command of the Valkyrie in
+          Command."). The SMHO Concept defines that MHO is required and in
+          which domains; VJADC2 defines how MHO is commanded and controlled
+          (WS-ViC-JADC2-001 §5).
+
+      - id: j2-intelligence
+        name: "J2 — Intelligence"
+        status: mapped_elsewhere
+        direction: sideways
+        location: Rune Weaving
+        note: "Strategic intelligence is a pillar responsibility (WS-Framework-Charter §7)."
+
+      - id: j8-resources
+        name: "J8 — Resources"
+        status: mapped_elsewhere
+        direction: sideways
+        location: Valkyrie Monetary Authority
+        note: "Resource allocation and monetary order are a pillar responsibility (WS-Framework-Charter §7)."
+
+      - id: j9-external-relations
+        name: "J9 — External Relations"
+        status: mapped_elsewhere
+        direction: sideways
+        location: Valkyrie Diplomatic Corps
+        note: "External relations are a pillar responsibility (WS-Framework-Charter §7)."
+
+      - id: j4-logistics
+        name: "J4 — Logistics"
+        status: needs_specification
+        note: "No current PUBLIC content. [NEEDS_SPECIFICATION]"
+
+      - id: j7-training
+        name: "J7 — Training"
+        status: needs_specification
+        note: "Overlaps with J1; no separate PUBLIC doctrine. [NEEDS_SPECIFICATION]"
+
+    joint_positions:
+      - id: c4isr-family
+        path: /pillars/joint-command/c4isr-family/
+        accountable: Valkyrie in Control of the Valkyrie Joint Command
+        review: all_contributors
+        escalation: Valkyrie in Control of the Valkyrie Joint Command
+        note: >
+          Disagreement among contributors is escalated to the accountable
+          role — not resolved by section seniority.
+        contributors:
+          - section: "J1 — Personnel"
+            scope: "GUIDE-001 through GUIDE-004, Interface Companion, inoculation support"
+          - section: "J3 — Operations"
+            scope: "C2 concept (adjacent jadc2/)"
+          - section: "J6 — Communications, C4ISR"
+            scope: "C4ISR doctrine, Framework Integrity Doctrine (public)"
+          - section: "VHA — Valkyrie Health Authority"
+            scope: "Cognitive inoculation and psychological safety"
+
+    offered_service:
+      id: global-security-framework
+      name: Global Security Framework
+      service_owner: Valkyrie in Control of the Valkyrie Joint Command
+      path: /pillars/joint-command/gsf/
+      note: >
+        The service Worshipping Sekhmet operationalizes to foster Ma'at
+        (WS-Framework-Charter §1). Service Owner: Valkyrie in Control of
+        the Valkyrie Joint Command (WS-ViC-SMT-CSC-001 §3.2, §5.4).
+        Neither a pillar nor an overarching framework.
+      documents:
+        - id: governing-reality-book
+          title: "Governing Reality from Orbit to Earth"
+          role: "High-Level Governance Description"
+          path: /pillars/joint-command/gsf/governing-reality-book/
+          external_repo: governing-reality-book
+
+    documents:
+      - id: VJC-ViC-APP-001
+        title: "Service Profile – Valkyrie in Command (Baddie Edition)"
+        path: /pillars/joint-command/profile/VJC-ViC-APP-001_Baddie_Edition.md
+        caveat: "For Aspirant Valkyries"
+      - id: WS-ViC-C4ISR-001-OP1-PUB
+        title: "Framework Integrity Doctrine (Public Version)"
+        path: /pillars/joint-command/c4isr-family/doctrine/WS-ViC-C4ISR-001-OP1-PUB.md
+        caveat: "For Aspirant Valkyries"
+      - id: WS-ViC-C4ISR-001-Guidance
+        title: "C4ISR Doctrine – Guidance for Aspirant Valkyries"
+        path: /pillars/joint-command/c4isr-family/doctrine/WS-ViC-C4ISR-001-Guidance.md
+        caveat: "For Aspirant Valkyries"
+      - id: VJC-ViC-C4ISR-GUIDE-001
+        title: "Strategic Development for Multiplanetary Existence"
+        path: /pillars/joint-command/c4isr-family/guides/VJC-ViC-C4ISR-GUIDE-001.md
+        caveat: "For Aspirant Valkyries"
+      - id: VJC-ViC-C4ISR-GUIDE-002
+        title: "Strategic Personnel Framework"
+        path: /pillars/joint-command/c4isr-family/guides/VJC-ViC-C4ISR-GUIDE-002.md
+        caveat: "For Aspirant Valkyries"
+      - id: VJC-ViC-C4ISR-GUIDE-003
+        title: "The Spiraling Path"
+        path: /pillars/joint-command/c4isr-family/guides/VJC-ViC-C4ISR-GUIDE-003.md
+        caveat: "For Aspirant Valkyries"
+      - id: VJC-ViC-C4ISR-GUIDE-004
+        title: "The Path to Valkyrie in Command"
+        path: /pillars/joint-command/c4isr-family/guides/VJC-ViC-C4ISR-GUIDE-004.md
+        caveat: "For Aspirant Valkyries"
+      - id: VJC-ViC-C4ISR-GUIDE-004-ANNEX-A
+        title: "Practical Development of the Core Prerequisites"
+        path: /pillars/joint-command/c4isr-family/guides/VJC-ViC-C4ISR-GUIDE-004-ANNEX-A.md
+        caveat: "For Aspirant Valkyries"
+      - id: VJC-VIC-INT-C4ISR-COMP-001
+        title: "Interface Companion"
+        path: /pillars/joint-command/c4isr-family/development/VJC-VIC-INT-C4ISR-COMP-001.md
+        caveat: "For Aspirant Valkyries"
+      - id: VJC-VIC-ARCH-GUIDE-003
+        title: "Inoculation Support for Aspiring Valkyries"
+        path: /pillars/joint-command/c4isr-family/development/VJC-VIC-ARCH-GUIDE-003.md
+        caveat: "For Aspirant Valkyries"
+      - id: VJC-ViC-C4ISR-ANNEX-003-COMPANION
+        title: "THE WEIGHT – Companion Guide"
+        path: /pillars/joint-command/c4isr-family/companions/VJC-ViC-C4ISR-ANNEX-003-COMPANION.md
+        caveat: "For Aspirant Valkyries"
+      - id: WS-ViC-JADC2-001-PUB
+        title: "Valkyrie Joint All-Domain Command & Control – A Public Reading"
+        path: /pillars/joint-command/jadc2/WS-ViC-JADC2-001-PUB.md
+        caveat: "For Aspirant Valkyries"
+
+  - id: rune-weaving
+    name: Rune Weaving
+    role: Valkyrie in Control of Rune Weaving
+    github_team: "@ws-org/valkyrie-in-control-rune-weaving"
+    status: partial
+    owns:
+      - /pillars/rune-weaving/
+    merge_authority: path
+    nist_govern: "2.2"
+    documents:
+      - id: VJC-ViC-SP-002
+        title: "Service Profile – Rune Weaving (Smartie Edition)"
+        path: /pillars/rune-weaving/profile/VJC-ViC-SP-002_Smartie_Edition.md
+        caveat: "For Aspirant Valkyries"
+
+  - id: health-authority
+    name: Valkyrie Health Authority
+    role: Valkyrie in Control of the Valkyrie Health Authority
+    github_team: "@ws-org/valkyrie-in-control-health-authority"
+    status: active
+    owns:
+      - /pillars/health-authority/
+    merge_authority: path
+    nist_govern: "2.1"
+    documents:
+      - id: VJC-ViC-APP-002
+        title: "Service Profile – Valkyrie Health Authority (Hottie Edition)"
+        path: /pillars/health-authority/profile/VJC-ViC-APP-002_Hottie_Edition.md
+        caveat: "For Aspirant Valkyries"
+      - id: VHA-PUB-EXEC-001
+        title: "INOC Series – Executive Summary"
+        path: /pillars/health-authority/inoc/VHA-PUB-EXEC-001_INOC.md
+        caveat: "For Aspirant Valkyries"
+      - id: VHA-INOC-LLM-GUIDE-001
+        title: "INOC-001 LLM Module – The Ritual"
+        path: /pillars/health-authority/inoc/VHA-INOC-LLM-GUIDE-001.md
+        caveat: "For Aspirant Valkyries"
+      - id: VHA-INOC-LLM-GUIDE-002
+        title: "INOC-001 LLM Capability Boundaries"
+        path: /pillars/health-authority/inoc/VHA-INOC-LLM-GUIDE-002.md
+        caveat: "For Aspirant Valkyries"
+      - id: VHA-DPC-001-PUB
+        title: "Data Protection Concept (Public Version)"
+        path: /pillars/health-authority/dpc/VHA-DPC-001-PUB.md
+        caveat: —
+
+  - id: accreditation-authority
+    name: Valkyrie Accreditation Authority
+    role: Valkyrie in Control of the Valkyrie Accreditation Authority
+    github_team: "@ws-org/valkyrie-in-control-accreditation-authority"
+    status: active
+    owns:
+      - /pillars/accreditation-authority/
+    merge_authority: path
+    nist_govern: "6.1"
+    documents:
+      - id: VJC-VIC-VAS-ADT-AMA-001
+        title: "Architecture Maturity Assessment (AMA)"
+        path: /pillars/accreditation-authority/audits/VJC-VIC-VAS-ADT-AMA-001.md
+      - id: VJC-VIC-VAS-VCMA-001
+        title: "Value Creation Maturity Audit (VCMA)"
+        path: /pillars/accreditation-authority/audits/VJC-VIC-VAS-VCMA-001.md
+      - id: WS-ViC-ADT-2026-06-21-003
+        title: "Valkyrie in Command Audit – Pyramid Concept"
+        path: /pillars/accreditation-authority/audits/WS-ViC-ADT-2026-06-21-003.md
+      - id: WLK-ADT-2026-06-27-Daenerys-Maat-001
+        title: "WLK ADT Audit Report – Ma'at Conformity Assessment"
+        path: /pillars/accreditation-authority/audits/WLK-ADT-2026-06-27-Daenerys-Maat-001.md
+      - id: VAA-ViC-EXT-MAAT-ACC-001-PUB
+        title: "Would They Recognise Us as Trustworthy? (Aspirant Summary)"
+        path: /pillars/accreditation-authority/externals/VAA-ViC-EXT-MAAT-ACC-001-PUB.md
+
+  - id: monetary-authority
+    name: Valkyrie Monetary Authority
+    role: Valkyrie in Control of the Valkyrie Monetary Authority
+    github_team: "@ws-org/valkyrie-in-control-monetary-authority"
+    status: partial
+    owns:
+      - /pillars/monetary-authority/
+    merge_authority: path
+    nist_govern: "2.1"
+    documents: []   # [NEEDS_SPECIFICATION] — PUBLIC reading of the Service Profile pending
+    public_references:
+      - id: VMA-ADT-MICA
+        version: "1.0"
+        date: "2026-06-30"
+        title: "Audit Report: VMA ADT MICA Crypto Regulation"
+        access: "Request via Valkyrie Joint Command (VHA-DPC-001-PUB §9)"
+        note: "Referenced, not stored in this library."
+    note: >
+      WS RESTRICTED Service Profile (v3.1) exists outside this library;
+      a PUBLIC reading is pending.
+
+  - id: judicial-authority
+    name: Valkyrie Judicial Authority
+    role: Valkyrie in Control of the Valkyrie Judicial Authority
+    github_team: "@ws-org/valkyrie-in-control-judicial-authority"
+    status: placeholder
+    owns:
+      - /pillars/judicial-authority/
+    merge_authority: path
+    nist_govern: "2.1"
+    documents: []   # [NEEDS_SPECIFICATION]
+
+  - id: diplomatic-corps
+    name: Valkyrie Diplomatic Corps
+    role: Valkyrie in Control of the Valkyrie Diplomatic Corps
+    github_team: "@ws-org/valkyrie-in-control-diplomatic-corps"
+    status: placeholder
+    owns:
+      - /pillars/diplomatic-corps/
+    merge_authority: path
+    nist_govern: "2.1"
+    documents: []   # [NEEDS_SPECIFICATION]
+
+boundaries:
+  - function: "Policy (J5)"
+    located_at: Valkyrie in Command
+    direction: upward
+    normative_basis: "WS-ViC-001; WS-Framework-Charter; WS-ViC-JADC2-001 §1.2, §5"
+  - function: "Strategic Intelligence (J2)"
+    located_at: Rune Weaving
+    direction: sideways
+    normative_basis: "WS-Framework-Charter §7"
+  - function: "Resource Allocation (J8)"
+    located_at: Valkyrie Monetary Authority
+    direction: sideways
+    normative_basis: "WS-Framework-Charter §7"
+  - function: "External Relations (J9)"
+    located_at: Valkyrie Diplomatic Corps
+    direction: sideways
+    normative_basis: "WS-Framework-Charter §7"
+
+open_items:
+  - item: "J4 — Logistics"
+    status: needs_specification
+    owner: Valkyrie Joint Command
+  - item: "J7 — Training"
+    status: needs_specification
+    owner: Valkyrie Joint Command
+    note: "Overlaps with J1."
+  - item: "PUBLIC reading of the VMA Service Profile"
+    status: needs_specification
+    owner: Valkyrie Monetary Authority
+  - item: "Valkyrie Judicial Authority pillar — PUBLIC documents"
+    status: needs_specification
+    owner: Valkyrie Judicial Authority
+  - item: "Valkyrie Diplomatic Corps pillar — PUBLIC documents"
+    status: needs_specification
+    owner: Valkyrie Diplomatic Corps
+  - item: "Back matter (Glossary, Index)"
+    status: needs_specification
+    owner: Valkyrie in Command
