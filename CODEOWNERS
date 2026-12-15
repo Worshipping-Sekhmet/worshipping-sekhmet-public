@@ -1,0 +1,146 @@
+# CODEOWNERS — Worshipping Sekhmet Public Document Library
+# Machine-readable enforcement of the role structure in ROLES.yaml.
+#
+# How GitHub reads this file:
+#   - The most specific matching rule wins (last matching pattern takes precedence).
+#   - Where multiple teams are listed on one line, ALL must approve.
+#   - A team listed here must be visible and have write access to the repository.
+#   - Teams are role containers; membership is governed by Valkyrie Vetting
+#     and internal policy, not by this repository.
+#
+# Structure:
+#   1. Organization — normative core (command/)
+#   2. Pillars — pillar-level defaults (pillars/<pillar>/)
+#   3. Section-level specificity within the Valkyrie Joint Command pillar
+#   4. Joint positions — all contributors must approve
+#   5. Repository infrastructure
+
+# ---------------------------------------------------------------------------
+# 1. Organization — normative core
+# ---------------------------------------------------------------------------
+# The normative core (command/) holds the leading documents of Worshipping
+# Sekhmet: WS-ViC-001 (Policy), WS-Framework-Charter, WS-ViC-SMHO-001.
+#
+# Content authority: the Valkyrie in Command (Policy Supremacy).
+# Operational gate: the Valkyrie in Control of the Valkyrie Joint Command,
+# Service Owner of the public interface.
+#
+# The Valkyrie in Command does not appear in CODEOWNERS. Her Policy Supremacy
+# over the normative core is a substantive approval requirement documented in
+# GOVERNANCE.md §4a — not a GitHub mechanism. A change to command/ requires
+# her documented approval before the Service Owner merges.
+
+/command/                                    @ws-org/valkyrie-in-control-joint-command
+
+# ---------------------------------------------------------------------------
+# 2. Pillars — pillar-level defaults
+# ---------------------------------------------------------------------------
+
+/pillars/joint-command/                      @ws-org/valkyrie-in-control-joint-command
+/pillars/rune-weaving/                       @ws-org/valkyrie-in-control-rune-weaving
+/pillars/health-authority/                   @ws-org/valkyrie-in-control-health-authority
+/pillars/accreditation-authority/            @ws-org/valkyrie-in-control-accreditation-authority
+/pillars/monetary-authority/                 @ws-org/valkyrie-in-control-monetary-authority
+/pillars/judicial-authority/                 @ws-org/valkyrie-in-control-judicial-authority
+/pillars/diplomatic-corps/                   @ws-org/valkyrie-in-control-diplomatic-corps
+
+# ---------------------------------------------------------------------------
+# 3. Section-level specificity — Valkyrie Joint Command pillar
+# ---------------------------------------------------------------------------
+# Specificity wins over the pillar default above. Each path is owned by the
+# responsible section, not by the pillar as a whole.
+
+# Profile and GSF remain with the Valkyrie in Control of the Valkyrie Joint Command
+/pillars/joint-command/profile/              @ws-org/valkyrie-in-control-joint-command
+/pillars/joint-command/gsf/                  @ws-org/valkyrie-in-control-joint-command
+
+# J3 — Operations: Command and Control concept (JADC2)
+/pillars/joint-command/jadc2/                @ws-org/j3-joint-command
+
+# ---------------------------------------------------------------------------
+# 4. Joint positions — all contributors must approve
+# ---------------------------------------------------------------------------
+# The C4ISR family is a joint position across J1, J3, J6 and VHA.
+# Any change to the family requires review by ALL listed teams.
+# Escalation for disagreement: Valkyrie in Control of the Valkyrie Joint Command
+# (see GOVERNANCE.md §6 and §10).
+
+/pillars/joint-command/c4isr-family/ \
+    @ws-org/j1-joint-command \
+    @ws-org/j3-joint-command \
+    @ws-org/j6-joint-command \
+    @ws-org/valkyrie-in-control-health-authority
+
+# Section-level scope within the joint position.
+# These lines refine the family line above: the most specific matching rule
+# applies. A change inside guides/ requires J1 and VHA; inside doctrine/ it
+# requires J6; inside development/ it requires J1; inside companions/ it
+# requires J1 and J6.
+
+/pillars/joint-command/c4isr-family/guides/ \
+    @ws-org/j1-joint-command \
+    @ws-org/valkyrie-in-control-health-authority
+
+/pillars/joint-command/c4isr-family/development/ \
+    @ws-org/j1-joint-command
+
+/pillars/joint-command/c4isr-family/doctrine/ \
+    @ws-org/j6-joint-command
+
+/pillars/joint-command/c4isr-family/companions/ \
+    @ws-org/j1-joint-command \
+    @ws-org/j6-joint-command
+
+# The family README is the joint position statement itself — all contributors
+# review it. (Covered by the family line above; listed here for clarity.)
+/pillars/joint-command/c4isr-family/README.md \
+    @ws-org/j1-joint-command \
+    @ws-org/j3-joint-command \
+    @ws-org/j6-joint-command \
+    @ws-org/valkyrie-in-control-health-authority
+
+# ---------------------------------------------------------------------------
+# 5. Repository infrastructure
+# ---------------------------------------------------------------------------
+# The repository is the public interface of the Global Security Framework,
+# whose Service Owner is the Valkyrie in Control of the Valkyrie Joint Command
+# (WS-ViC-SMT-CSC-001 §3.2, §5.4). Repository infrastructure is therefore
+# under the responsibility of the Valkyrie in Control of the Valkyrie Joint
+# Command — not the Valkyrie in Command. The Valkyrie in Command's authority
+# over the normative core (command/) flows through her Policy Supremacy,
+# not through ownership of the repository platform.
+
+/README.md                                   @ws-org/valkyrie-in-control-joint-command
+/GOVERNANCE.md                               @ws-org/valkyrie-in-control-joint-command
+/ROLES.yaml                                  @ws-org/valkyrie-in-control-joint-command
+/CODEOWNERS                                  @ws-org/valkyrie-in-control-joint-command
+/EDITORIAL_STANDARDS.md                      @ws-org/valkyrie-in-control-joint-command
+/MATURATION.md                               @ws-org/valkyrie-in-control-joint-command
+/LICENSE                                     @ws-org/valkyrie-in-control-joint-command
+
+/.github/                                    @ws-org/valkyrie-in-control-joint-command
+
+# Derivation notes — the Downward Compilation of the Asset Register to
+# PUBLIC. Per ISCS §3.3(d), the originating Valkyrie is responsible; for
+# this compilation that is the Service Owner of the public interface (VJC).
+# VAA retains ownership of the Asset Register itself, not of the derivation
+# note.
+/derivation_notes/                           @ws-org/valkyrie-in-control-joint-command
+
+# ---------------------------------------------------------------------------
+# Notes for reviewers
+# ---------------------------------------------------------------------------
+# - If a path is not matched by any rule above, it falls to the nearest
+#   parent rule (e.g. /pillars/joint-command/ for an unclassified file in
+#   the pillar root).
+# - If a team listed here is missing or has no write access, GitHub ignores
+#   that entry and falls back to the next rule. Verify team visibility after
+#   any team rename.
+# - The C4ISR family lines list multiple teams on purpose: the joint position
+#   is enforced by requiring all contributors to approve. Do not reduce the
+#   list to a single owner without an explicit decision of the accountable
+#   role (Valkyrie in Control of the Valkyrie Joint Command).
+# - @ws-org/valkyrie-in-command does not appear as a code owner. The Valkyrie
+#   in Command's Policy Supremacy over command/ is a substantive approval
+#   requirement (GOVERNANCE.md §4a), not a GitHub mechanism. Do not add the
+#   team back without an explicit decision.
