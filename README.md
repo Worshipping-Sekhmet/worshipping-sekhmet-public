@@ -149,10 +149,9 @@ The **Boundary Statements** in `GOVERNANCE.md` document what the Valkyrie Joint 
 
 | Repository | What it holds |
 | :--- | :--- |
-| `governing-reality-book` | The manuscript *Governing Reality from Orbit to Earth* — the High-Level Governance Description of the Global Security Framework. |
 | `.github` | Organization profile and community files. |
 
-The manuscript is the entry point for readers new to the framework. This document library is the reference shelf for readers who need the underlying documents.
+This document library is the reference shelf for readers who need the underlying documents.
 
 ---
 
