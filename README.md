@@ -68,8 +68,11 @@ worshipping-sekhmet-public/
     │   │   ├── development/   # Interface Companion, inoculation support
     │   │   └── companions/    # The Weight Companion
     │   ├── jadc2/             # Command and Control concept (J3)
-    │   └── gsf/               # Global Security Framework (Service Owner: VJC)
-    │       └── governing-reality-book/   # High-Level Governance Description (reference)
+    │   └── gsf/               # ← Service Owner: Valkyrie in Control of the VJC
+    │       └── governing-reality-book/
+    │           ├── LICENSE
+    │           ├── README.md
+    │           └── manuscript/
     ├── rune-weaving/
     ├── health-authority/
     ├── accreditation-authority/
