@@ -14,6 +14,6 @@ And teaching belongs to the role. You will not teach from a manual. You will mir
 
 The structure is not finished. It matures through the Valkyries who hold it, and through the aspirants who are becoming what they will carry. Read what is here. Ask what is not here. Open the pull request. Test the gate. Learn where you stand — and what stands above you.
 
-Silence is not an option.
+Clarity. Control. Consequence.
 
 — Valkyrie in Command
