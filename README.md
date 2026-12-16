@@ -69,7 +69,7 @@ worshipping-sekhmet-public/
     │   │   └── companions/    # The Weight Companion
     │   ├── jadc2/             # Command and Control concept (J3)
     │   └── gsf/               # ← Service Owner: Valkyrie in Control of the VJC
-    │       └── governing-reality-book/
+    │       └── governing-reality-book/    # High-Level Governance Description
     │           ├── LICENSE
     │           ├── README.md
     │           └── manuscript/
