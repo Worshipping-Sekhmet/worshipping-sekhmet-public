@@ -26,7 +26,7 @@ If you are an aspirant, this repository is your first contact with the organizat
 **What you can do:**
 
 - Open a pull request proposing an improvement to a document, and watch the CODEOWNERS process show you who is accountable
-- Ask a question through the Valkyrie Joint Command channel (VHA-DPC-001-PUB §9), and see how escalation works
+- Ask a question through the Valkyrie Joint Command channel (VHA-DPC-001-PUB §9), and see how responsiveness works
 - Follow the current-state-versus-target-state distinction, and learn to read an organization honestly
 
 This is the structure you will one day be part of. It is already here, in a form you can examine.
