@@ -71,6 +71,8 @@ pillars. No content of the register is reproduced in this repository.
 - any operational threshold, classification caveat detail or internal
   governance mechanic
 
+Transfer of the manuscript. The manuscript Governing Reality from Orbit to Earth was relocated from its earlier standalone repository into this library at pillars/joint-command/gsf/governing-reality-book/ on 16. December 2026. This is a structural relocation, not a Downward Compilation — the classification was PUBLIC before and after. The earlier repository is archived; its history remains readable. The manuscript remains the High-Level Governance Description of the Global Security Framework under the Service Owner of the public interface.
+
 ---
 
 ## 6. Responsibility
