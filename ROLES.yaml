@@ -169,7 +169,6 @@ pillars:
           title: "Governing Reality from Orbit to Earth"
           role: "High-Level Governance Description"
           path: /pillars/joint-command/gsf/governing-reality-book/
-          external_repo: governing-reality-book
 
     documents:
       - id: VJC-ViC-APP-001
