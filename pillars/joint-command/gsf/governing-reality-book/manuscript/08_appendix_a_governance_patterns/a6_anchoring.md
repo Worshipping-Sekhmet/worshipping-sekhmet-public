@@ -74,6 +74,15 @@ The Responsible Disclosure Doctrine is public because the protection of the boun
 | Operational form of the ZTCE determination gate | Restricted | `[NEEDS_SPECIFICATION]` |
 | Invalidated shielding argument (systemic form) | Restricted | `[NEEDS_SPECIFICATION]` |
 | Operational thresholds for refusal | Restricted | `[NEEDS_SPECIFICATION]` |
+| Object of treatment: UNCRC deviation | Public | UNCRC Art. 3, Art. 12 (public international instrument) |
+| Protection absolute, jurisdiction-independent | Public | VHA-DPC-001-PUB §1 |
+| Victim data at WS SECRET equivalent | Public | VHA-DPC-001-PUB §3 |
+| Right to protection, information, erasure, downgrade | Public | VHA-DPC-001-PUB §4.1–4.4 |
+| Right to be informed of suspicion | Public | VHA-DPC-001-PUB §4.5 |
+| 24-hour report on illegitimate downgrade | Public | VHA-DPC-001-PUB §5 |
+| VJC enforcement authority | Public | VHA-DPC-001-PUB §6 |
+| The default and its inhibition | Public | VJC-ViC-APP-001 §4 (for aspirant Valkyries) |
+| The five phases and temporal windows | Public | Treatment plan view (architecture view AV-1 / OV-1d) |
 
 The Appendix anchors the argument in the public form. Where the operational form is restricted, the boundary is marked — not resolved.
 
@@ -82,6 +91,24 @@ The Appendix anchors the argument in the public form. Where the operational form
 - **A.5** (Synthesis) frames the Layer B triad as the measurement surface of the three patterns. A.6 addresses the grounding of the refusal that the three patterns serve — not a fourth pattern, but the normative anchor of the chain.
 - **A.7** (Mapping to NIST SI RMF 2.0) brings the per-pattern mappings together; A.6 supplies the governance-necessity anchor that the mapping presupposes.
 - **A.8** (Relation to the Main Text) closes the Appendix by relating patterns to argument. A.6 is the section in which the argument's public anchor is named — the place where the Main Text and the Appendix meet on the same sentence.
+
+### A.6.9 The Treatment Plan Anchor
+
+The refusal of exposure is not a sanction; it is the first phase of a treatment plan. The plan's object is a **deviation against the UN Convention on the Rights of the Child** — the best interests of the child (Art. 3) and the right to be heard (Art. 12) — treated as a ZTCE matter. Where national or international law provides stronger protection, it takes precedence, provided it does not conflict with the non-negotiable principles of the Worshipping Sekhmet Policy.
+
+The plan runs in five phases, each with a temporal discipline:
+
+| Phase | What it does | Temporal window |
+| :--- | :--- | :--- |
+| **1 — Acute protection and containment** | Victim shielding, WS SECRET isolation, no orbital reality exposure, VJC operational tasking, reporting to VHA-ViC and VAA-ViC | Containment within 2 h; report within 24 h. **Consequence of failure: ACC-R — the accreditation is revoked, the ATO suspended, without discretionary authority.** |
+| **2 — Assessment and cognitive warfare gate** | Internal stocktaking; strategic situation analysis; gate resolution — whether the determination is authentic | Stocktaking ≤ 24 h; analysis ≤ 48 h; gate resolution ≤ 72 h |
+| **3 — Measure design, legitimation and release** | Design of proportionate measures through existing structures; VJA Ma'at assessment; release | Design ≤ 72 h; legitimation ≤ 24 h; cooldown 72 h |
+| **4 — Oversight-governed intervention and execution** | Execution under MHO; need-to-know; two-person principle; pseudonymisation | Ongoing |
+| **5 — Stabilisation, return and post-observation** | Independent cleanup verification; root-cause analysis; observation; annual capacity report | Return ≤ 14 days; observation 6 months |
+
+The treatment plan is the operational expression of the ZTCE enforcement commitment (VHA-DPC-001-PUB, Foreword). The commitment is "enforced — without exception"; the plan is how the enforcement is conducted — containment of the victim's exposure, assessment of the deviation and of the authenticity of any determination, legitimation of proportionate measures, execution under oversight, and stabilisation with learning. The treatment plan has a hard stop. Where containment is not enforced within the window, the accreditation is revoked — ACC-R, the negative accreditation decision, immediate and without discretionary authority. ACC-R addresses the system; III-B (Illegitimate) addresses the actor. The refusal of exposure (the boundary enforced around the victim) and the withdrawal of trust (the accreditation revoked) are two forms of the same consequence — the first what the plan achieves, the second what follows when the boundary cannot be held.
+
+Two distinctions hold throughout. First: a **deviation** is an indicator; a **ZTCE compromise** is a determination. The treatment plan begins with the determination, not with the allegation — and the cognitive warfare gate is where the determination's authenticity is tested. Second: the refusal **denies the trigger condition**, not the default itself. The default is permanent; what the plan denies is the collapse of the oversight capacity that would release it.
 
 > **Learning Note:** A boundary that is only defended is a wall; a boundary that is anchored is a function.
 > Ask: *for the boundary I am responsible for, is the enforcement commitment public — and is the guard against its misuse public with it?*
