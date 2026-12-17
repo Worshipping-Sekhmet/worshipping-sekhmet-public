@@ -61,6 +61,7 @@ Pattern 1 maps to five NIST SI RMF 2.0 subcategories, as outcome-level additions
 
 | NIST Subcategory | What Pattern 1 adds |
 | :--- | :--- |
+| **GOVERN 2.1** | Autonomy tiers recorded as documented role structure — the tier classification is part of the role and responsibility record, not a separate policy statement |
 | **GOVERN 3.2** | Documented autonomy tiers that classify agent decision classes (autonomous, proxy-confirmed, escalation-required, prohibited) with corresponding oversight obligations |
 | **MAP 2.2** | Oversight protocols that specify pause-and-confirm triggers at defined consequence thresholds, not only at the start of a task chain |
 | **MEASURE 3.3** | Override measurement extended to include drift detection across delegation chains and latency of human intervention relative to agent action cadence |
