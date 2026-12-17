@@ -83,6 +83,9 @@ The Responsible Disclosure Doctrine is public because the protection of the boun
 | VJC enforcement authority | Public | VHA-DPC-001-PUB §6 |
 | The default and its inhibition | Public | VJC-ViC-APP-001 §4 (for aspirant Valkyries) |
 | The five phases and temporal windows | Public | Treatment plan view (architecture view AV-1 / OV-1d) |
+| ACC-R as the negative accreditation decision | Public | SBS-001 §4 (Layer A: Boundary Coherence — ACC-R); CSC §8.3 (Public Reading) |
+| The hard stop: withdrawal of trust on failed containment | Public | Treatment plan view (AV-1 / OV-1d) |
+| ACC-R addresses the system; III-B addresses the actor | Public | CSC §8.3; VJADC2-PUB §6.5–6.6 |
 
 The Appendix anchors the argument in the public form. Where the operational form is restricted, the boundary is marked — not resolved.
 
