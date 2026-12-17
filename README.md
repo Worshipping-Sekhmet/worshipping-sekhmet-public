@@ -85,6 +85,10 @@ worshipping-sekhmet-public/
 
 ## 4. How to Navigate
 
+The repository can be entered from several directions. Start from where you stand — and if you are new, begin with the field guide.
+
+**If you are new to this repository** — begin with [`EXPLORATION.md`](EXPLORATION.md), the field guide: a reading path, the questions to ask, the structure at a glance, and the first actions. It is written for aspirant Valkyries and for vetted Valkyries new to the library.
+
 **If you are an aspirant** — start with `pillars/joint-command/c4isr-family/guides/` for the development guides (GUIDE-001 through GUIDE-004) and `pillars/joint-command/c4isr-family/development/` for the Interface Companion and inoculation support. `pillars/health-authority/inoc/` holds the cognitive inoculation series. `pillars/rune-weaving/profile/` and `pillars/joint-command/profile/` describe the roles you may grow into.
 
 **If you are a partner or reviewer** — start with `command/` for the normative core (Policy, Charter, SMHO), then `pillars/joint-command/gsf/` for the Global Security Framework's high-level governance description. The Boundary Statements in `GOVERNANCE.md` show what the Valkyrie Joint Command does not claim.
