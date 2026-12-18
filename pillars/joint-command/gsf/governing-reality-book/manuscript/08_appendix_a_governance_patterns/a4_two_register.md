@@ -78,7 +78,7 @@ Pattern 3 maps to three NIST SI RMF 2.0 subcategories, as outcome-level addition
 | :--- | :--- |
 | **MANAGE 1.x** | A scaling plan that distinguishes normal operation (demand ≤ capacity) from contingency operation (demand > capacity or external shock), with defined transition triggers and a stated maximum duration |
 | **MANAGE 2.x** | Contingency-regime activation has a named authority, a maximum duration, and a ratchet-prevention mechanism (automatic review before the regime becomes permanent) |
-| **GOVERN 6.x** | Third-party oversight arrangements include capacity attestations (throughput, coverage, surge capability) that are monitored as part of ongoing third-party risk management—a subject developed further in A.6 |
+| **GOVERN 6.x** | Third-party oversight arrangements include capacity attestations (throughput, coverage, surge capability) that are monitored as part of ongoing third-party risk management—consolidated in the mapping table (A.7.2, GOVERN 6.x) |
 
 Each addition is formulated as outcome language that fits the existing subcategory structure. No new subcategory is proposed; no subcategory is renumbered. As with Patterns 1 and 2, the pattern is designed to be backward-compatible with the SI RMF 2.0 structure as drafted.
 
