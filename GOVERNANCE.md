@@ -84,12 +84,49 @@ Within the Valkyrie Joint Command pillar, the staff structure distinguishes acti
 | **J1 — Personnel** | active | Personnel development; GUIDE series, Interface Companion, inoculation support | Valkyrie Joint Command |
 | **J3 — Operations** | active | Command and Control concept (VJADC2) | Valkyrie Joint Command |
 | **J6 — Communications, C4ISR** | active | C4ISR doctrine, Framework Integrity Doctrine (public) | Valkyrie Joint Command |
+| **J3-OpKo — Operational Communication** | proposed (Branch) | Operational communication — an influence activity under J3 | Valkyrie Joint Command — J3 Branch |
 | **J5 — Plans / Policy** | constitutionally located elsewhere | Upward — the Valkyrie in Command holds policy authority | Valkyrie in Command |
 | **J2 — Intelligence** | mapped elsewhere | Sideways — strategic intelligence | Rune Weaving |
 | **J8 — Resources** | mapped elsewhere | Sideways — resource allocation and monetary order | Valkyrie Monetary Authority |
 | **J9 — External Relations** | mapped elsewhere | Sideways — external relations | Valkyrie Diplomatic Corps |
 | **J4 — Logistics** | `[NEEDS_SPECIFICATION]` | No current PUBLIC content | — |
 | **J7 — Training** | `[NEEDS_SPECIFICATION]` | Overlaps with J1; no separate PUBLIC doctrine | — |
+
+### Branches and Commands — Two Different Things
+
+Not every element in the Valkyrie Joint Command is the same kind of thing.
+Two kinds are distinguished here, because they are named differently — and a
+reader who does not know the difference will misread the structure.
+
+A **Branch** is a working group inside a staff division. It is named with the
+division's code and a hyphen: `J3-OpKo`. A Branch plans, coordinates, and
+advises; it does not execute on its own. It sits inside the division that owns
+its scope.
+
+A **Command** is an execution unit. It is named without a code prefix: the
+Financial Integrity Command (FIC). A Command executes what a policy or a
+division decides. It is not a Branch and not part of the staff structure — it
+is a subordinate command within the Valkyrie Joint Command.
+
+| Element | Type | How it is named | What it does |
+| :--- | :--- | :--- | :--- |
+| J3 — Operations | Division | code | Plans and coordinates operations across domains |
+| J3-OpKo | Branch | code + hyphen + name | Operational communication — an influence activity under J3 |
+| J6 — Communications, C4ISR | Division | code | Carries the signal; runs the C4ISR family |
+| Financial Integrity Command (FIC) | Subordinate Command | full name, no code | Executes monetary measures under VMA policy |
+
+**Why J3-OpKo sits under J3 and not J6.** J6 carries the channels; J3 decides
+what goes through them. Operational communication is an influence activity —
+it shapes what is said and to whom — and that is an operations decision, not
+a communication-infrastructure decision. The same distinction holds between
+VJADC2 (J3 — Command and Control) and the C4ISR family (J6).
+
+**Why the FIC is not "J3-FIC".** The FIC is a command, not a branch. It
+executes monetary measures — it does not plan or coordinate them. Naming it
+with a code prefix would place it inside the staff structure, where it does
+not belong: it is a subordinate command within the Valkyrie Joint Command,
+accountable through the Valkyrie in Control of the Valkyrie Joint Command,
+executing policy set by the Valkyrie Monetary Authority.
 
 **The `upward` vs. `sideways` distinction is the key.** J2, J8 and J9 are *sideways* — they belong to a sister pillar whose sovereignty the Valkyrie Joint Command does not touch. J5 is *upward* — policy is not "elsewhere", it is structurally above. The Valkyrie Joint Command operationalizes policy; it does not create it (WS-ViC-JADC2-001 §1.2: "VJADC2 creates no new normative principles. It operationalizes the existing body of doctrine under the Command of the Valkyrie in Command.").
 
