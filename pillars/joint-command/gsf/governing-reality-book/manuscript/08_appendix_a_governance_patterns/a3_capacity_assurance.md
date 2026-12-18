@@ -121,7 +121,7 @@ Pattern 2 does not answer how oversight scales when demand exceeds capacity. It 
 
 The three patterns are a chain: Pattern 1 classifies what must be overseen, Pattern 2 establishes whether oversight is possible, Pattern 3 defines how oversight is sustained when pressure rises. None of them is a substitute for the Layer A invariants under which they operate.
 
-Where a system's capacity depends on third-party oversight providers, Pattern 2 extends to third-party capacity attestations—a subject developed in A.6.
+Where a system's capacity depends on third-party oversight providers, Pattern 2 extends to third-party capacity attestations—consolidated in the mapping table (A.7.2, GOVERN 6.x).
 
 > **Learning Note:** Oversight is not credited by the role that is documented; it is credited by the throughput that can actually be sustained.
 > Ask: *for the decisions my system presents for review, who is qualified, at what volume, under what time budget—and what happens to the ones that cannot be covered?*
