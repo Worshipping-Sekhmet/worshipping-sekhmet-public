@@ -60,6 +60,8 @@ pillars. No content of the register is reproduced in this repository.
 4. The C4ISR family was modelled as a joint position across J1, J3, J6 and the
    Valkyrie Health Authority.
 
+Operational decision on Caveat Overrides: No Caveat Override is permitted in this PUBLIC repository; handling caveats such as Valkyrie Eyes Only (VEO) are strictly enforced as non-negotiable access boundaries, and existing references to higher-classified artifacts are limited to structural placeholders without content, title, or hash disclosure (see derivation_notes/audit-note-caveat-override.md).
+
 ---
 
 ## 5. What Was Not Carried Over
