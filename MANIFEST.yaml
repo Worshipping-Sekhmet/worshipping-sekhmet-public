@@ -1,0 +1,330 @@
+# MANIFEST.yaml — Worshipping Sekhmet Public Document Library
+# Purpose: Machine-readable inventory of the PUBLIC document library.
+# Supports SoA View 3 (Asset Inventory, VAS v9.6 Core §5.8),
+# registry reconciliation against VAA-REG-AR-2026-001 (v3.84),
+# and pre-release / role-validation gates (validate-roles workflow).
+#
+# Normative Authority:
+#   - This file is Supporting Material (VAS v9.6 Core §1, Rank 11).
+#   - It does NOT replace VAA-REG-AR-2026-001 (the authoritative meta-registry).
+#   - Where Doc-ID and AST-ID are both present, Doc-ID is authoritative (VAS §28.7.2).
+#   - Classification: PUBLIC only. No Caveat Override permitted
+#     (see derivation_notes/audit-note-caveat-override.md).
+
+schema_version: "1.0"
+repository: "Worshipping-Sekhmet/worshipping-sekhmet-public"
+classification: "PUBLIC"
+last_updated: "2026-12-18"
+service_owner: "Valkyrie in Control of the Valkyrie Joint Command"
+platform_gate: "@ws-org/valkyrie-in-control-joint-command"
+registry_reference:
+  doc_id: "VAA-REG-AR-2026-001"
+  version: "3.84"
+  note: "Reference baseline for structural mapping only; VEO/WS RESTRICTED content excluded."
+
+# ---------------------------------------------------------------------------
+# 1. Root & Infrastructure Documents
+# ---------------------------------------------------------------------------
+assets:
+  - path: "README.md"
+    doc_id: null
+    ast_id: null
+    role: "repository_overview"
+    classification: "PUBLIC"
+    status: "active"
+    accountable: "Valkyrie in Control of the Valkyrie Joint Command"
+    codeowners: "@ws-org/valkyrie-in-control-joint-command"
+    derived_from: "VAA-REG-AR-2026-001 (structure only, ISCS §3.3)"
+    integrity_hash: null
+    registry_status: "not_in_register"
+    notes: "Entry point and navigation for the PUBLIC document library."
+
+  - path: "FOREWORD.md"
+    doc_id: null
+    ast_id: null
+    role: "foreword"
+    classification: "PUBLIC"
+    status: "active"
+    content_authority: "Valkyrie in Command"
+    accountable: "Valkyrie in Control of the Valkyrie Joint Command"
+    codeowners: "@ws-org/valkyrie-in-control-joint-command"
+    integrity_hash: null
+    registry_status: "not_in_register"
+    notes: "Opening word from the Valkyrie in Command."
+
+  - path: "GOVERNANCE.md"
+    doc_id: null
+    ast_id: null
+    role: "governance"
+    classification: "PUBLIC"
+    status: "active"
+    accountable: "Valkyrie in Control of the Valkyrie Joint Command"
+    codeowners: "@ws-org/valkyrie-in-control-joint-command"
+    integrity_hash: null
+    registry_status: "not_in_register"
+    notes: "Human-readable role matrix, staff structure, and boundary statements."
+
+  - path: "ROLES.yaml"
+    doc_id: null
+    ast_id: null
+    role: "governance_machine_readable"
+    classification: "PUBLIC"
+    status: "active"
+    accountable: "Valkyrie in Control of the Valkyrie Joint Command"
+    codeowners: "@ws-org/valkyrie-in-control-joint-command"
+    integrity_hash: null
+    registry_status: "not_in_register"
+    notes: "Machine-readable role structure; includes proposed branch j3-opko."
+
+  - path: "CODEOWNERS"
+    doc_id: null
+    ast_id: null
+    role: "enforcement"
+    classification: "PUBLIC"
+    status: "active"
+    accountable: "Valkyrie in Control of the Valkyrie Joint Command"
+    codeowners: "@ws-org/valkyrie-in-control-joint-command"
+    integrity_hash: null
+    registry_status: "not_in_register"
+    notes: "Path-to-role enforcement. Note: verify §4a cross-reference against GOVERNANCE.md."
+
+  - path: "EDITORIAL_STANDARDS.md"
+    doc_id: null
+    ast_id: null
+    role: "editorial_standards"
+    classification: "PUBLIC"
+    status: "active"
+    accountable: "Valkyrie in Control of the Valkyrie Joint Command"
+    codeowners: "@ws-org/valkyrie-in-control-joint-command"
+    integrity_hash: null
+    registry_status: "not_in_register"
+    notes: "Terminology, PUBLIC-only gate, ISCS §3.3 Downward Compilation, [NEEDS_SPECIFICATION] rules."
+
+  - path: "CAPABILITY_MAP.md"
+    doc_id: null
+    ast_id: null
+    role: "capability_map"
+    classification: "PUBLIC"
+    status: "draft"
+    accountable: "Valkyrie in Control of the Valkyrie Joint Command"
+    codeowners: "@ws-org/valkyrie-in-control-joint-command"
+    integrity_hash: null
+    registry_status: "not_in_register"
+    notes: "ITIL 4 practices x SoA views. Known gaps include View 3 Asset Inventory and W-Level mapping."
+
+  - path: "EXPLORATION.md"
+    doc_id: null
+    ast_id: null
+    role: "field_guide"
+    classification: "PUBLIC"
+    status: "final"
+    accountable: "Valkyrie in Control of the Valkyrie Joint Command"
+    codeowners: "@ws-org/valkyrie-in-control-joint-command"
+    integrity_hash: null
+    registry_status: "not_in_register"
+    notes: "Onboarding and reading path for aspirants and vetted Valkyries."
+
+  - path: "MATURATION.md"
+    doc_id: null
+    ast_id: null
+    role: "maturation_guide"
+    classification: "PUBLIC"
+    status: "active"
+    accountable: "Valkyrie in Control of the Valkyrie Joint Command"
+    codeowners: "@ws-org/valkyrie-in-control-joint-command"
+    integrity_hash: null
+    registry_status: "not_in_register"
+    notes: "Defines the repository as an organizational development environment."
+
+  - path: "LICENSE"
+    doc_id: null
+    ast_id: null
+    role: "license"
+    classification: "PUBLIC"
+    status: "active"
+    accountable: "Valkyrie in Control of the Valkyrie Joint Command"
+    codeowners: "@ws-org/valkyrie-in-control-joint-command"
+    integrity_hash: null
+    registry_status: "not_in_register"
+    notes: "CC BY-NC-ND 4.0 full legal code."
+
+  # -------------------------------------------------------------------------
+  # 2. Derivation & Provenance Records
+  # -------------------------------------------------------------------------
+  - path: "derivation_notes/hierarchy.md"
+    doc_id: null
+    ast_id: null
+    role: "provenance_record"
+    classification: "PUBLIC"
+    status: "final"
+    accountable: "Valkyrie in Control of the Valkyrie Joint Command"
+    codeowners: "@ws-org/valkyrie-in-control-joint-command"
+    derived_from: "VAA-REG-AR-2026-001 (v3.84, structure template only)"
+    integrity_hash: null
+    registry_status: "not_in_register"
+    notes: "ISCS §3.3(c) provenance record for the PUBLIC pillar hierarchy."
+
+  - path: "derivation_notes/audit-note-caveat-override.md"
+    doc_id: null
+    ast_id: null
+    role: "audit_note"
+    classification: "PUBLIC"
+    status: "active"
+    accountable: "Valkyrie in Control of the Valkyrie Joint Command"
+    codeowners: "@ws-org/valkyrie-in-control-joint-command"
+    integrity_hash: null
+    registry_status: "not_in_register"
+    notes: "Operational decision prohibiting Caveat Overrides in the PUBLIC track."
+
+  # -------------------------------------------------------------------------
+  # 3. Normative Core (command/) — Content Authority: Valkyrie in Command
+  # -------------------------------------------------------------------------
+  - path: "command/policy/"
+    doc_id: "WS-ViC-001"
+    ast_id: "AST-004"
+    version: "1.1"
+    role: "normative_core"
+    classification: "PUBLIC"
+    status: "active"
+    content_authority: "Valkyrie in Command"
+    platform_gate: "@ws-org/valkyrie-in-control-joint-command"
+    algorithm: "SHA3-512"
+    registry_status: "format_invalid_see_D.3"
+    notes: "Embedded whitespace anomaly recorded in Asset Register D.3."
+
+  - path: "command/charter/"
+    doc_id: "WS-Framework-Charter"
+    ast_id: "AST-005"
+    version: "1.1"
+    role: "normative_core"
+    classification: "PUBLIC"
+    status: "active"
+    content_authority: "Valkyrie in Command"
+    platform_gate: "@ws-org/valkyrie-in-control-joint-command"
+    algorithm: "SHA3-512"
+    registry_status: "unverified_see_D.3"
+    notes: "Unverified hash status recorded in Asset Register D.3."
+
+  - path: "command/smho/"
+    doc_id: "WS-ViC-SMHO-001"
+    ast_id: "AST-006"
+    version: "1.9"
+    role: "normative_core"
+    classification: "PUBLIC"
+    status: "active"
+    content_authority: "Valkyrie in Command"
+    platform_gate: "@ws-org/valkyrie-in-control-joint-command"
+    algorithm: "SHA3-512"
+    registry_status: "unverified_see_D.3"
+    notes: "Unverified hash status recorded in Asset Register D.3."
+
+  # -------------------------------------------------------------------------
+  # 4. Seven Sovereign Pillars (pillars/) & GSF Service Instance
+  # -------------------------------------------------------------------------
+  - path: "pillars/joint-command/"
+    doc_id: null
+    ast_id: null
+    role: "pillar"
+    classification: "PUBLIC"
+    status: "active"
+    accountable: "Valkyrie in Control of the Valkyrie Joint Command"
+    codeowners: "@ws-org/valkyrie-in-control-joint-command"
+    notes: "Active divisions: J1, J3, J6. Proposed branch: J3-OpKo. Open: J4, J7 [NEEDS_SPECIFICATION]."
+
+  - path: "pillars/joint-command/jadc2/"
+    doc_id: "WS-ViC-JADC2-001-PUB"
+    ast_id: "AST-098"
+    version: "1.0"
+    role: "public_reading"
+    classification: "PUBLIC"
+    status: "active"
+    accountable: "Valkyrie in Control of the Valkyrie Joint Command"
+    responsible: "J3 — Operations"
+    codeowners: "@ws-org/j3-joint-command"
+    derived_from: "WS-ViC-JADC2-001 (AST-097, WS RESTRICTED / VEO — not in repo)"
+    registry_status: "missing_hash_see_D.3"
+    notes: "Companion PUBLIC reading. Both AST-097 and AST-098 carry D.3 hash findings."
+
+  - path: "pillars/joint-command/c4isr-family/"
+    doc_id: null
+    ast_id: null
+    role: "joint_position"
+    classification: "PUBLIC"
+    status: "active"
+    accountable: "Valkyrie in Control of the Valkyrie Joint Command"
+    contributors:
+      - "@ws-org/j1-joint-command"
+      - "@ws-org/j3-joint-command"
+      - "@ws-org/j6-joint-command"
+      - "@ws-org/valkyrie-in-control-health-authority"
+    notes: "Joint position requiring approval from all four contributors."
+
+  - path: "pillars/joint-command/gsf/governing-reality-book/"
+    doc_id: null
+    ast_id: null
+    role: "service_instance"
+    classification: "PUBLIC"
+    status: "active"
+    accountable: "Valkyrie in Control of the Valkyrie Joint Command"
+    codeowners: "@ws-org/valkyrie-in-control-joint-command"
+    notes: "High-Level Governance Description of the GSF. Relocated 2026-12-16."
+
+  - path: "pillars/rune-weaving/"
+    doc_id: null
+    ast_id: null
+    role: "pillar"
+    classification: "PUBLIC"
+    status: "partial"
+    accountable: "Valkyrie in Control of Rune Weaving"
+    codeowners: "@ws-org/valkyrie-in-control-rune-weaving"
+    notes: "Partial — role profile and strategic intelligence."
+
+  - path: "pillars/health-authority/"
+    doc_id: null
+    ast_id: null
+    role: "pillar"
+    classification: "PUBLIC"
+    status: "active"
+    accountable: "Valkyrie in Control of the Valkyrie Health Authority"
+    codeowners: "@ws-org/valkyrie-in-control-health-authority"
+    notes: "Active — role profile, INOC series, Data Protection Concept (PUBLIC)."
+
+  - path: "pillars/accreditation-authority/"
+    doc_id: null
+    ast_id: null
+    role: "pillar"
+    classification: "PUBLIC"
+    status: "active"
+    accountable: "Valkyrie in Control of the Valkyrie Accreditation Authority"
+    codeowners: "@ws-org/valkyrie-in-control-accreditation-authority"
+    notes: "Active — audits and external assessments."
+
+  - path: "pillars/monetary-authority/"
+    doc_id: null
+    ast_id: null
+    role: "pillar"
+    classification: "PUBLIC"
+    status: "partial"
+    accountable: "Valkyrie in Control of the Valkyrie Monetary Authority"
+    codeowners: "@ws-org/valkyrie-in-control-monetary-authority"
+    notes: "Structural placeholder for restricted Service Profile; PUBLIC reading pending."
+
+  - path: "pillars/judicial-authority/"
+    doc_id: null
+    ast_id: null
+    role: "pillar"
+    classification: "PUBLIC"
+    status: "placeholder"
+    accountable: "Valkyrie in Control of the Valkyrie Judicial Authority"
+    codeowners: "@ws-org/valkyrie-in-control-judicial-authority"
+    notes: "Placeholder — [NEEDS_SPECIFICATION]. No PUBLIC documents yet."
+
+  - path: "pillars/diplomatic-corps/"
+    doc_id: null
+    ast_id: null
+    role: "pillar"
+    classification: "PUBLIC"
+    status: "placeholder"
+    accountable: "Valkyrie in Control of the Valkyrie Diplomatic Corps"
+    codeowners: "@ws-org/valkyrie-in-control-diplomatic-corps"
+    notes: "Placeholder — [NEEDS_SPECIFICATION]. No PUBLIC documents yet."
