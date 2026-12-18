@@ -50,18 +50,19 @@ pillars:
     merge_authority: path
     nist_govern: "2.1"
     sub_units:
-      - id: j1-personnel
+- id: j1-personnel
         name: "J1 — Personnel"
+        type: division
         status: active
         github_team: "@ws-org/j1-joint-command"
         accountable: Valkyrie in Control of the Valkyrie Joint Command
         responsible: "J1 — Personnel"
+        description: >
+          Personnel development and the aspirant pipeline. Document scope
+          overlaps with the C4ISR family as a joint position.
         owns:
           - /pillars/joint-command/c4isr-family/guides/
           - /pillars/joint-command/c4isr-family/development/
-        note: >
-          Personnel development and the aspirant pipeline. Document scope
-          overlaps with the C4ISR family as a joint position.
           
       - id: j3-operations
         name: "J3 — Operations"
@@ -91,16 +92,23 @@ pillars:
 
       - id: j6-communications-c4isr
         name: "J6 — Communications, C4ISR"
+        type: division
         status: active
         github_team: "@ws-org/j6-joint-command"
         accountable: Valkyrie in Control of the Valkyrie Joint Command
         responsible: "J6 — Communications, C4ISR"
+        description: >
+          C4ISR doctrine and technical guidance; Framework Integrity Doctrine
+          (public edition). Maintaining Authority for the SoA Framework and
+          architectural Point of Contact for all SMT integrations — cross-pillar.
         owns:
           - /pillars/joint-command/c4isr-family/doctrine/
           - /pillars/joint-command/c4isr-family/companions/
-        note: >
-          C4ISR doctrine and technical guidance; Framework Integrity
-          Doctrine (public edition).
+        architectural_role:
+          role: Maintaining Authority — SoA Framework
+          scope: cross-pillar (architectural Point of Contact for all SMT integrations)
+          normative_basis: VJC-ViC-ARCH-SoA-001 §2, §2.1
+          codeowner_for: [/CAPABILITY_MAP.md]
 
       - id: j5-plans-policy
         name: "J5 — Plans / Policy"
