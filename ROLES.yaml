@@ -62,19 +62,32 @@ pillars:
         note: >
           Personnel development and the aspirant pipeline. Document scope
           overlaps with the C4ISR family as a joint position.
-
+          
       - id: j3-operations
         name: "J3 — Operations"
+        type: division
         status: active
         github_team: "@ws-org/j3-joint-command"
         accountable: Valkyrie in Control of the Valkyrie Joint Command
         responsible: "J3 — Operations"
+        description: >
+          Operations and the Command and Control concept (VJADC2). C2 is the
+          operational counterpart to the C4ISR systems; the concept lives in
+          jadc2/, adjacent to the C4ISR family.
         owns:
           - /pillars/joint-command/jadc2/
-        note: >
-          Command and Control concept (JADC2). C2 is the operational
-          counterpart to the C4ISR systems; the concept lives in jadc2/,
-          adjacent to the C4ISR family.
+        branches:
+          - id: j3-opko
+            name: "J3-OpKo — Operational Communication"
+            type: branch
+            status: proposed
+            accountable: Valkyrie in Control of the Valkyrie Joint Command
+            responsible: "J3-OpKo Branch"
+            owns: []          # [NEEDS_SPECIFICATION] — no PUBLIC documents yet
+            note: >
+              Operational communication as an influence activity under J3 —
+              not a command and not a technical communication function (J6).
+              J6 carries the channels; J3 decides what goes through them.
 
       - id: j6-communications-c4isr
         name: "J6 — Communications, C4ISR"
