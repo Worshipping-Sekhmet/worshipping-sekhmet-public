@@ -1,13 +1,21 @@
 # ROLES.yaml — Worshipping Sekhmet Public Document Library
 # Machine-readable counterpart to GOVERNANCE.md.
-# Enforced through CODEOWNERS; validated by .github/workflows/validate-roles.yml.
+# Enforced through CODEOWNERS; validated by .github/workflows/validate-roles.yml
+# (workflow pending — see open_items).
 # Membership of all teams is governed by Valkyrie Vetting and internal policy
 # and is not a PUBLIC matter. Teams are role containers.
+#
+# Element taxonomy
+#   division             staff division, J1–J9
+#   branch               working group inside a division — J<n>-<Name>
+#   cell                 functional group inside a branch
+#   liaison_cell         interface at the boundary to another pillar
+#   subordinate_command  execution unit within the pillar — no code prefix
 
 meta:
   schema_version: "1.0"
   repository: Worshipping-Sekhmet/worshipping-sekhmet-public
-  last_review: "2026-12-15"
+  last_review: "2026-12-18"
   structure_source: "VAA-REG-AR-2026-001 v3.84 — structure template only"
   derivation: "Downward Compilation — ISCS §3.3"
   derivation_note: "derivation_notes/hierarchy.md"
@@ -28,6 +36,10 @@ organization:
     merge_authority: final
     github_team: "@ws-org/valkyrie-in-command"
     nist_govern: "2.3"
+    note: >
+      @ws-org/valkyrie-in-command is not a CODEOWNER. Policy Supremacy over
+      command/ is a substantive approval requirement (GOVERNANCE.md §4a), not
+      a GitHub mechanism.
     documents:
       - id: WS-ViC-001
         title: "Worshipping Sekhmet Policy"
@@ -49,8 +61,9 @@ pillars:
       - /pillars/joint-command/
     merge_authority: path
     nist_govern: "2.1"
+
     sub_units:
-- id: j1-personnel
+      - id: j1-personnel
         name: "J1 — Personnel"
         type: division
         status: active
@@ -63,7 +76,7 @@ pillars:
         owns:
           - /pillars/joint-command/c4isr-family/guides/
           - /pillars/joint-command/c4isr-family/development/
-          
+
       - id: j3-operations
         name: "J3 — Operations"
         type: division
@@ -112,6 +125,7 @@ pillars:
 
       - id: j5-plans-policy
         name: "J5 — Plans / Policy"
+        type: function
         status: constitutionally_located_elsewhere
         direction: upward
         location: Valkyrie in Command
@@ -127,13 +141,19 @@ pillars:
 
       - id: j2-intelligence
         name: "J2 — Intelligence"
+        type: function
         status: mapped_elsewhere
         direction: sideways
         location: Rune Weaving
-        note: "Strategic intelligence is a pillar responsibility (WS-Framework-Charter §7)."
+        liaison: rw-strategic-risk-liaison
+        note: >
+          Strategic intelligence is a pillar responsibility (WS-Framework-
+          Charter §7). The interface to the pillar is the RW Strategic Risk
+          Liaison Cell.
 
       - id: j8-resources
         name: "J8 — Resources"
+        type: function
         status: mapped_elsewhere
         direction: sideways
         location: Valkyrie Monetary Authority
@@ -141,6 +161,7 @@ pillars:
 
       - id: j9-external-relations
         name: "J9 — External Relations"
+        type: function
         status: mapped_elsewhere
         direction: sideways
         location: Valkyrie Diplomatic Corps
@@ -148,13 +169,70 @@ pillars:
 
       - id: j4-logistics
         name: "J4 — Logistics"
+        type: division
         status: needs_specification
         note: "No current PUBLIC content. [NEEDS_SPECIFICATION]"
 
       - id: j7-training
         name: "J7 — Training"
+        type: division
         status: needs_specification
         note: "Overlaps with J1; no separate PUBLIC doctrine. [NEEDS_SPECIFICATION]"
+
+    liaison_cells:
+      - id: rw-strategic-risk-liaison
+        name: "RW Strategic Risk Liaison Cell"
+        type: liaison_cell
+        counterpart: Rune Weaving
+        status: proposed
+        accountable: Valkyrie in Control of the Valkyrie Joint Command
+        responsible: "Liaison Cell Lead"
+        owns: []          # [NEEDS_SPECIFICATION] — no PUBLIC documents yet
+        functions:
+          - channel for Certainty Levels A/B/C (information reliability)
+          - channel for Reality Picture updates and requests
+          - channel for strategic risk assessments (four classes, six domains)
+          - channel for early warning and escalation by impact
+          - point of contact for Rune Weaving as Inter-Pillar Coordination Instance
+        note: >
+          J2 — Intelligence remains mapped to Rune Weaving (sideways). This
+          cell is not a J2 division; it is the interface through which the VJC
+          receives and requests strategic risk input from the pillar that
+          holds the authority. Coordination, not command.
+
+    subordinate_commands:
+      - id: financial-integrity-command
+        name: "Financial Integrity Command (FIC)"
+        type: subordinate_command
+        status: active
+        accountable: Valkyrie in Control of the Valkyrie Joint Command
+        responsible: "Financial Integrity Command"
+        description: >
+          Subordinate command within the Valkyrie Joint Command — the
+          organizational component through which the VJC carries out Monetary
+          Policy within the GSF. Executes monetary measures (tariffs, service
+          access, asset freezes, transaction monitoring); accompanies the VJC
+          on the resilience of monetary systems and on third-party risk
+          management for finance. Not a branch and not part of the staff
+          structure.
+        functions:
+          - execution of monetary measures within the GSF — under VMA policy
+          - economic statecraft operational execution (reparations, asset freezes)
+          - technical side-channel resilience, in coordination with the VMA
+          - resilience of monetary systems
+          - third-party risk management for finance
+        relationship_to_vma: >
+          The VMA defines Monetary Policy — the rules, standards, and
+          instruments. The VJC, together with its organizational component
+          the FIC, carries out Monetary Policy within the GSF. Cooperative
+          complementarity: the VMA sets the framework; the VJC/FIC handles
+          operational execution. Both act under the Policy Supremacy of the
+          Valkyrie in Command.
+        owns: []          # [NEEDS_SPECIFICATION] — no PUBLIC documents yet
+        public_anchor: "[NEEDS_SPECIFICATION] — evidenced in restricted VMA documents; a PUBLIC anchor is pending"
+        note: >
+          A subordinate command, named without a code prefix. It executes; it
+          does not plan or coordinate (those are J3 / VMA functions).
 
     joint_positions:
       - id: c4isr-family
@@ -312,6 +390,12 @@ pillars:
       - id: VAA-ViC-EXT-MAAT-ACC-001-PUB
         title: "Would They Recognise Us as Trustworthy? (Aspirant Summary)"
         path: /pillars/accreditation-authority/externals/VAA-ViC-EXT-MAAT-ACC-001-PUB.md
+    public_references:
+      - id: WT-SCM-W-2026-42
+        date: "2026-06-15"
+        title: "Meaningful Human Oversight in Automated Customs Systems: Implications for WTO Subsidy Regulation"
+        type: "WTO Committee communication (VAA)"
+        note: "Public WTO document; VAA external engagement on MHO in automated trade enforcement."
 
   - id: monetary-authority
     name: Valkyrie Monetary Authority
@@ -365,6 +449,7 @@ boundaries:
     located_at: Rune Weaving
     direction: sideways
     normative_basis: "WS-Framework-Charter §7"
+    interface: rw-strategic-risk-liaison
   - function: "Resource Allocation (J8)"
     located_at: Valkyrie Monetary Authority
     direction: sideways
@@ -382,6 +467,18 @@ open_items:
     status: needs_specification
     owner: Valkyrie Joint Command
     note: "Overlaps with J1."
+  - item: "J3-OpKo — branch establishment"
+    status: proposed
+    owner: Valkyrie Joint Command
+    note: "No team handle yet; no PUBLIC documents yet."
+  - item: "RW Strategic Risk Liaison Cell — establishment"
+    status: proposed
+    owner: Valkyrie Joint Command
+    note: "Interface to Rune Weaving; no PUBLIC documents yet."
+  - item: "Financial Integrity Command — PUBLIC anchor"
+    status: needs_specification
+    owner: Valkyrie Joint Command
+    note: "Evidenced in restricted VMA documents (SPS, strategy paper); a PUBLIC anchor is pending."
   - item: "PUBLIC reading of the VMA Service Profile"
     status: needs_specification
     owner: Valkyrie Monetary Authority
@@ -391,6 +488,10 @@ open_items:
   - item: "Valkyrie Diplomatic Corps pillar — PUBLIC documents"
     status: needs_specification
     owner: Valkyrie Diplomatic Corps
+  - item: "validate-roles workflow"
+    status: needs_specification
+    owner: Valkyrie Joint Command
+    note: ".github/workflows/validate-roles.yml — referenced in meta, not yet implemented."
   - item: "Back matter (Glossary, Index)"
     status: needs_specification
     owner: Valkyrie in Command
