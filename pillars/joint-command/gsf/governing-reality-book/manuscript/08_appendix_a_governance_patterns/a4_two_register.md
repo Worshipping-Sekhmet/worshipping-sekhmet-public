@@ -94,7 +94,7 @@ Without Pattern 1, the regime distinction has no object: *what* is being scaled?
 
 The three patterns are a chain, not three alternatives. None of them is a substitute for the Layer A invariants under which they operate. And the chain's completion is the Appendix's answer to the Main Text's question: *how does governance refuse exposure across scales, not only at a single scale?*
 
-Where the regime depends on third-party oversight providers, Pattern 3 extends to third-party capacity attestations—the subject developed in A.6.
+Where the regime depends on third-party oversight providers, Pattern 3 extends to third-party capacity attestations—consolidated in the mapping table (A.7.2, GOVERN 6.x).
 
 > **Learning Note:** A regime that has no exit is not a contingency—it is a drift with a name.
 > Ask: *when I entered the regime I am now in, what condition triggered it—and does that condition still hold?*
