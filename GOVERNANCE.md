@@ -253,6 +253,34 @@ For the C4ISR family specifically, disagreements among J1, J3, J6 and VHA escala
 
 Merge authority into `main` rests with the accountable role for the affected path, or with the repository maintainers acting under that accountability. External contributors may propose changes by pull request; they do not merge.
 
+### 10a. Branches and the Review Path
+
+`main` is the stable line of the repository: the state every reader receives,
+always reviewable, never pushed to directly. Every change arrives through a
+pull request.
+
+A working branch is short-lived and single-purpose. One branch, one purpose,
+one pull request — named for what it does (`docs/`, `fix/`, `feat/` followed
+by a short description). When the pull request merges, the branch is deleted.
+There is no hierarchy of long-lived branches — no development line, no release
+line, no environment branches — because a branch that persists becomes a
+second truth, and a second truth is a divergence waiting to happen.
+
+Phases are pull requests, not branches. The phases of the change cascade
+(schema, checker, workflow, templates) each arrive as a reviewed pull request
+against `main`; none of them lives on a branch of its own.
+
+The Valkyrie in Control is not the branch manager. She is accountable for
+what reaches `main`: the CODEOWNERS review is the operational form of that
+accountability. A branch is responsibility — the working ground; the merge is
+accountability — the decision that the work becomes real. The branch is where
+work is done; `main` is where it is answered for.
+
+Branch protection makes the path the only path: a pull request is required
+before merging, review from Code Owners is required, direct pushes and force
+pushes are blocked, and no role bypasses it. Without it the path is a habit;
+with it, it is a structure.
+
 ---
 
 ## 11. Current State versus Target State
