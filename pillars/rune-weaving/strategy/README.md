@@ -32,11 +32,15 @@ and its relationship to the Worshipping Sekhmet Framework.
 - **Document status:** A Markdown rendering does not change the source
   document’s approval status or make it normative.
 
-## Classification and ISCS Context
+## Publication and Classification Context
 
-The source documents in this folder are PUBLIC. They were released before
-the ISCS was operationalized. This historical context does not imply that
-they were classified under a later ISCS version.
+The source document is PUBLIC. The Valkyrie in Command decided on
+2026-07-01 to publish it on `t.me/wlkcmd`. The repository commit recording
+that decision provides the publication provenance: [commit reference].
+
+The document predates the operationalization of the ISCS. Its PUBLIC status
+is based on the recorded publication decision, not on retrospective
+application of a later ISCS version.
 
 ## Editorial and Integrity Notes
 
