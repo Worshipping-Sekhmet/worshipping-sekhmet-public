@@ -16,6 +16,14 @@ Companion issue to the proposed `GOVERNANCE.md` update. Evolves the J6 capabilit
 3. **Classification, Containment & Dossier Authority:** Separates non-`PUBLIC` / `WS SECRET` command from downward-compiled `PUBLIC` records (`ISCS §3.3`).
 4. **C4ISR / Doctrine Joint Reviewer:** Represents J3 alongside J1, J6, and VHA, escalating intra-family friction to Joint Command accountability.
 
+#### Service Framing & Incremental GSF Lifecycle Coverage
+- **Service Orientation (Non-J6 Scope):** J3's operational mandate is framed as a governed operational service (threat picture, `VJADC2` execution, `J3-OpKo`, and MHO-gated containment), distinct from J6's architectural/transport stewardship and VAA's accreditation authority.
+- **Incremental Deployment Phases:**
+  - *Onboarding & Transition (Sea Trial / Accreditation):* Maintain relational-boundary awareness (Level I–III-B), detect *Staged MHO*, and support observation/transition readiness without assuming full baseline parity.
+  - *Change, OTA & Recall Operations:* Support operational impact assessment across release/update and incident/recall gates under MHO and W-level prerequisites.
+  - *Auditability & Derivation Control:* Preserve versioned, hash-protected decision traceability for MHO actions while keeping non-`PUBLIC` / `WS SECRET` records outside the repository.
+  - *Escalation & Enforcement Interface:* Route severe *Policy Space* breaches and reportable tracks cleanly across VJC control, VAA/VJA interfaces, and sovereign pillars.
+
 #### Handoff & Checklist
 - [ ] Merge `GOVERNANCE.md` boundary & register-precedence addition (subject to `CODEOWNERS` review).
 - [ ] **J1:** Map functions to W-level competencies, vetting/shielding routing, and deputy/shift/surge coverage.
