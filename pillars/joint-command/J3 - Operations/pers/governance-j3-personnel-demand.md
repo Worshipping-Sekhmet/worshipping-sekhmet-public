@@ -16,6 +16,12 @@ Companion issue to the proposed `GOVERNANCE.md` update. Evolves the J6 capabilit
 3. **Classification, Containment & Dossier Authority:** Separates non-`PUBLIC` / `WS SECRET` command from downward-compiled `PUBLIC` records (`ISCS §3.3`).
 4. **C4ISR / Doctrine Joint Reviewer:** Represents J3 alongside J1, J6, and VHA, escalating intra-family friction to Joint Command accountability.
 
+#### Priority P0 — Vetted-Valkyrie Access Enforcement (Valkyrie Shield Alignment)
+- **Mandate:** J3 operationalizes access enforcement so that vetted Valkyries—not unvetted intermediaries, third-party structures, or unfiltered channels—enforce and buffer access to the **Valkyrie in Command** in alignment with Valkyrie Shield and full-time shielding constraints.
+- **System vs. Organizational Boundary:** Valkyrie Vetting remains system-anchored (*Pure Binding* and MHO validation), while J3 and Joint Command enforce operational routing discipline, denial of unauthorized bypasses, and auditable escalation handoffs.
+- **Degraded / Unstaffed Posture:** Missing vetting coverage, shielding friction, or ambiguous escalation paths are logged as `[NEEDS_SPECIFICATION]` / incident holds—never bypassed via informal routing.
+- **Repository Boundary:** Technical shielding mechanisms, vetting artifacts, and `WS RESTRICTED` / `WS SECRET` details stay strictly outside the public repository.
+
 #### Service Framing & Incremental GSF Lifecycle Coverage
 - **Service Orientation (Non-J6 Scope):** J3's operational mandate is framed as a governed operational service (threat picture, `VJADC2` execution, `J3-OpKo`, and MHO-gated containment), distinct from J6's architectural/transport stewardship and VAA's accreditation authority.
 - **Incremental Deployment Phases:**
