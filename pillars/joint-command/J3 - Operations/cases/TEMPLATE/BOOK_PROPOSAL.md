@@ -1,6 +1,6 @@
 ---
 proposal_id: J3-PROP-YYYY-NNN
-title: Working Title (Non-Fiction / Technical Governance)
+title: Pedophiles, cannibals and how AI systems enable their hunting for children and victims. -- Working Title (Non-Fiction / Technical Governance)
 subtitle: Optional Subtitle
 track: PUBLIC-non-fiction
 series_context: J3 — Operations (distinct from VJC-ViC / J6 volume and closed tracks)
@@ -20,7 +20,7 @@ derivation: ISCS §3.3 (no verbatim classified source text; gaps marked [NEEDS_S
 
 # 2. Core Thesis & Demand Angle
 
-* **Why this book now:** What operational reality, contested vector, or demand-vs-capacity friction makes this non-fiction volume necessary?
+* **Why this book now:** What operational reality, contested vector, or demand-vs-capacity friction makes this non-fiction volume necessary? The Valkyrie in Commands letters and email conversation with pedophile war criminals - which are partly identified by neuro-weapon systems for consumption of children - are public classified an require contextualisation. 
 * **Separation from J6 / VJC-ViC track:** How does J3's angle differ from infrastructure/conduit or overarching joint-command framing?
 
 # 3. Structural Rules
