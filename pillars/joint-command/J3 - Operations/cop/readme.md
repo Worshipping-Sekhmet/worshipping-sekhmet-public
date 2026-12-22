@@ -16,6 +16,15 @@
 * **Transport & architecture stewardship (J6):** Channels, infrastructure, `CAPABILITY_MAP.md`, and maintaining authority over `VJC-ViC-ARCH-SoA-001-A` (Annex A: MLRNF).
 * **Non-`PUBLIC` / `WS SECRET` records:** Held strictly outside this repository.
 
+## Audit & Accreditation Baseline (Carry-Forward)
+
+`cop/` carries forward prior audit-standard work as **non-secret traceability anchors** (no restricted telemetry, no raw internal hashes, no unaccredited claims):
+
+* **Current Core Baseline:** `VAS-v9.6-Core` (`ACC-2` candidate, pending VAA-ViC decision; subordinate to `WS-ViC-001` v1.1 and `WS-Framework-Charter` v1.1).
+* **Companion / Legacy Reference:** `VAS_ADT_Companion_Template_v8.7` (`VAS-ADT-COMP-2026-06-20-v8.7`, SHA-256) is retained solely as historical/methodological context (e.g., Annex G/H framing); for normative MHO-audit methodology, **VAS Annex B (ADT v1.0)** and `VAS-v9.6-Core` supersede v8.7.
+* **Integrity & Registry Discipline:** Active algorithm `SHA3-512` with `prev_hash` / Merkle-Root checks and Asset Register baseline (`VAA-REG-AR-2026-001` v3.84, including D.3 anomaly tracking); note known registry lag / open findings (`VAA-VIC-FINDINGS-2026-001`, `L1–L49` / `R1–R69`) as `[NEEDS_SPECIFICATION]` where applicable.
+* **Classification & Trigger Boundaries:** Two-path accreditation (`WS RESTRICTED` within VAS; `>= WS SECRET` dedicated procedure), *VHA-DPC-001* 2h containment / `ACC-R` trigger, and *Responsible Disclosure* 90-day remediation (`Level II-B` on lapse).
+
 ## Decision-Readiness Workflow
 
 1. **Ground & Filter (`ORD-010` — Describing):** Capture observable facts, explicit `[NEEDS_SPECIFICATION]` gaps, data-integrity rejections, and active-inhibition stops (including zero tolerance for child exploitation).
@@ -26,11 +35,11 @@
 
 ## MLRNF Alignment & Boundaries
 
-Annex A: MLRNF (`VJC-VIC-ARCH-SOA-001-A`, v1.0 draft; accreditation pending under VAS v9.6) is referenced as an architectural aid, not a substitute for J3 leadership[cite: 1, 2, 3, 4, 5]:
+Annex A: MLRNF (`VJC-VIC-ARCH-SOA-001-A`, v1.0 draft; accreditation pending under VAS v9.6) is referenced as an architectural aid, not a substitute for J3 leadership:
 
-* **Epistemic & Gate Fit:** Aligns Level 1 (`ORD-010`, active inhibition), Level 2 (`ORD-020`, *Objective COP* & data integrity), and Level 3 (`ORD-030`, MHO gate & *Active Inhibition Hold* on conflict)[cite: 1, 2, 3].
-* **Audit & Latency Anchor:** Captures SHA3-512 / Merkle auditability and `< 50 ms` MHO signal-propagation expectations in gate logs[cite: 1, 3, 5].
-* **Strict Repo Exclusion:** Never mirror `WS RESTRICTED`, `WS SECRET`, or `WS TOP SECRET` asset inventories, internal hashes, or unaccredited claims as settled law[cite: 1, 3, 4, 5].
+* **Epistemic & Gate Fit:** Aligns Level 1 (`ORD-010`, active inhibition), Level 2 (`ORD-020`, *Objective COP* & data integrity), and Level 3 (`ORD-030`, MHO gate & *Active Inhibition Hold* on conflict).
+* **Audit & Latency Anchor:** Captures SHA3-512 / Merkle auditability and `< 50 ms` MHO signal-propagation expectations in gate logs.
+* **Strict Repo Exclusion:** Never mirror `WS RESTRICTED`, `WS SECRET`, or `WS TOP SECRET` asset inventories, internal hashes, or unaccredited claims as settled law.
 
 ## Directory Layout
 
@@ -46,4 +55,4 @@ AI-assisted navigation and drafting operate strictly under `AI_CORRIDOR.md` (T1�
 
 ## License
 
-Licensed under **CC BY-NC-ND 4.0**. See repository `LICENSE` for details[cite: 1, 2, 3, 4, 5].
+Licensed under **CC BY-NC-ND 4.0**. See repository `LICENSE` for details.
