@@ -1,1 +1,1 @@
-Commitment escalation of responsible role owners over time serves auditability and pressure campaigns.
+Commitment escalation of responsible role owners over time serves auditability and therefore pressure campaigns.
